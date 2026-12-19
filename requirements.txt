@@ -1,0 +1,4 @@
+netmiko
+paramiko
+pyyaml
+python-dotenv

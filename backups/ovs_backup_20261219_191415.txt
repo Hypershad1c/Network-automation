@@ -1,0 +1,12 @@
+cbd6eb0c-96e8-4709-bd91-7040cd4c0245
+    Bridge br0
+        Port veth1
+            tag: 10
+            Interface veth1
+        Port veth2
+            tag: 20
+            Interface veth2
+        Port br0
+            Interface br0
+                type: internal
+    ovs_version: "3.5.0"

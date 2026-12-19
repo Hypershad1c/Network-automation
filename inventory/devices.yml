@@ -1,0 +1,12 @@
+devices:
+  - name: SW1
+    hostname: 192.168.10.2
+    platform: cisco_ios
+    port: 22
+    username: admin
+
+  - name: SW2
+    hostname: 192.168.10.3
+    platform: cisco_ios
+    port: 22
+    username: admin

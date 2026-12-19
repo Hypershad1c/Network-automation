@@ -1,0 +1,8 @@
+vlans:
+  - port: veth1
+    vlan_id: 10
+    description: PC1 - Administration
+
+  - port: veth2
+    vlan_id: 20
+    description: PC2 - Users
